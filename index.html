@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cenkler Supply | Fornecimento B2G e B2B no Sul do Brasil</title>
+  <meta name="description" content="Cenkler Supply — Operação B2G e B2B em cross-docking atendendo órgãos públicos e empresas no RS, SC e PR em 7 segmentos estratégicos." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #14284b;
+      --navy-mid: #1f3864;
+      --blue: #2563eb;
+      --sky: #0ea5e9;
+      --emerald: #059669;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --radius: 14px;
+      --shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(1120px, 92%); margin: 0 auto; }
+
+    /* Navbar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+      gap: 1rem;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      font-weight: 800;
+      font-size: 1.12rem;
+      letter-spacing: -0.02em;
+      color: var(--navy);
+    }
+    .brand-mark {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--navy), var(--blue));
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-size: 0.95rem;
+      font-weight: 800;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.6rem;
+      font-size: 0.94rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    .nav-links a:hover { color: var(--navy); }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.72rem 1.25rem;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.94rem;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+      cursor: pointer;
+      border: none;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary {
+      background: var(--blue);
+      color: #fff;
+      box-shadow: 0 6px 18px rgba(37, 99, 235, 0.25);
+    }
+    .btn-primary:hover { background: #1d4ed8; }
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.12);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.32);
+    }
+    .btn-outline:hover { background: rgba(255, 255, 255, 0.2); }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 58%, #1e40af 100%);
+      color: #fff;
+      padding: 5rem 0 4.5rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 85% 20%, rgba(14, 165, 233, 0.22), transparent 45%);
+      pointer-events: none;
+    }
+    .hero-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1.25fr 0.9fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+    .badge-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background: rgba(16, 185, 129, 0.18);
+      border: 1px solid rgba(52, 211, 153, 0.4);
+      color: #a7f3d0;
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 1.2rem;
+    }
+    .hero h1 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.15;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      margin-bottom: 1.1rem;
+    }
+    .hero p {
+      color: #dbeafe;
+      font-size: 1.07rem;
+      max-width: 60ch;
+      margin-bottom: 1.8rem;
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 0.9rem; }
+    .hero-panel {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: var(--radius);
+      padding: 1.6rem;
+      backdrop-filter: blur(8px);
+    }
+    .metric-list { display: grid; gap: 1rem; }
+    .metric-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding-bottom: 0.85rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    }
+    .metric-item:last-child { border-bottom: none; padding-bottom: 0; }
+    .metric-label { font-size: 0.9rem; color: #cbd5e1; }
+    .metric-val { font-size: 1.15rem; font-weight: 700; color: #fff; }
+
+    /* Sections */
+    section { padding: 4.5rem 0; }
+    .section-head {
+      text-align: center;
+      max-width: 660px;
+      margin: 0 auto 2.8rem;
+    }
+    .section-eyebrow {
+      color: var(--blue);
+      font-weight: 700;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 0.4rem;
+    }
+    .section-head h2 {
+      font-size: clamp(1.55rem, 2.8vw, 2.15rem);
+      color: var(--navy);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.65rem;
+    }
+    .section-head p { color: var(--muted); font-size: 1rem; }
+
+    /* Grids & Cards */
+    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.4rem; }
+    .grid-segments { display: grid; grid-template-columns: repeat(auto-fit, minmax(245px, 1fr)); gap: 1.25rem; }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      box-shadow: var(--shadow);
+      transition: transform 0.18s ease, border-color 0.18s ease;
+    }
+    .card:hover { transform: translateY(-3px); border-color: #bfdbfe; }
+
+    .cnae-tag {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--navy-mid);
+      background: #eff6ff;
+      border: 1px solid #dbeafe;
+      padding: 0.22rem 0.6rem;
+      border-radius: 6px;
+      margin-bottom: 0.75rem;
+    }
+    .card h3 {
+      font-size: 1.08rem;
+      color: var(--navy);
+      margin-bottom: 0.45rem;
+      font-weight: 700;
+    }
+    .card p { font-size: 0.93rem; color: var(--muted); }
+
+    .icon-box {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: #eff6ff;
+      color: var(--blue);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 1.1rem;
+      margin-bottom: 0.95rem;
+    }
+
+    /* Contact Box */
+    .contact-wrap {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%);
+      color: #fff;
+      border-radius: 20px;
+      padding: 2.8rem;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 2rem;
+      align-items: center;
+      box-shadow: 0 20px 45px rgba(20, 40, 75, 0.18);
+    }
+    .contact-wrap h2 { font-size: 1.75rem; margin-bottom: 0.65rem; }
+    .contact-wrap p { color: #dbeafe; margin-bottom: 1.2rem; }
+    .contact-card {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+    }
+    .email-display {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #fff;
+      word-break: break-all;
+      margin: 0.35rem 0 1rem;
+    }
+    .copy-feedback {
+      font-size: 0.84rem;
+      color: #a7f3d0;
+      margin-top: 0.55rem;
+      min-height: 1.2em;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      background: #fff;
+      padding: 2rem 0;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1rem;
+      align-items: center;
+    }
+
+    @media (max-width: 860px) {
+      .hero-grid, .grid-2, .grid-3, .contact-wrap { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .contact-wrap { padding: 1.8rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <span class="brand-mark">CS</span>
+        <span>CENKLER SUPPLY</span>
+      </a>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#atuacao">Atuação B2G &amp; B2B</a>
+        <a href="#segmentos">7 Segmentos</a>
+        <a href="#diferenciais">Diferenciais</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a href="mailto:cenklersupply@gmail.com?subject=Solicita%C3%A7%C3%A3o%20de%20Cota%C3%A7%C3%A3o%20-%20Cenkler%20Supply" class="btn btn-primary">
+        Solicitar Cotação
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="badge-pill">Atendimento Regional: RS • SC • PR | Lei 14.133/2021</div>
+          <h1>Suprimentos corporativos e públicos com inteligência logística em Cross-Docking.</h1>
+          <p>
+            A Cenkler Supply conecta distribuidoras homologadas a órgãos públicos (B2G) e empresas privadas (B2B)
+            no Sul do Brasil, garantindo agilidade de entrega, rastreabilidade fiscal e conformidade integral em 7 CNAEs estratégicos.
+          </p>
+          <div class="hero-actions">
+            <a href="#contato" class="btn btn-primary">Falar com Compras &amp; Licitações</a>
+            <a href="#segmentos" class="btn btn-outline">Conhecer os 7 Segmentos</a>
+          </div>
+        </div>
+        <aside class="hero-panel" aria-label="Resumo operacional">
+          <div class="metric-list">
+            <div class="metric-item">
+              <span class="metric-label">Cobertura Geográfica</span>
+              <span class="metric-val">RS, SC e PR</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-label">Segmentos Homologados</span>
+              <span class="metric-val">7 CNAEs Ativos</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-label">Modelo Logístico</span>
+              <span class="metric-val">Cross-Docking Ágil</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-label">Canais Atendidos</span>
+              <span class="metric-val">B2G (PNCP) &amp; B2B</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="atuacao">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-eyebrow">Modelo de Atuação</div>
+          <h2>Eficiência comercial para Setor Público e Empresas</h2>
+          <p>Atendimento estruturado desde a análise técnica de edital até a entrega conferida com DANFE e rastreio.</p>
+        </div>
+        <div class="grid-2">
+          <article class="card">
+            <div class="icon-box">B2G</div>
+            <h3>Licitações Públicas &amp; Dispensas Eletrônicas</h3>
+            <p>
+              Participação ativa em Pregões Eletrônicos, Atas de Registro de Preços (SRP) e Dispensas no PNCP,
+              Compras.gov.br e portais estaduais/municipais, com documentação SICAF, CNDs regulares e propostas em estrita conformidade com a Lei 14.133/2021.
+            </p>
+          </article>
+          <article class="card">
+            <div class="icon-box">B2B</div>
+            <h3>Fornecimento Corporativo Programado</h3>
+            <p>
+              Cotações ágeis para frotas, indústrias, escritórios e prestadores de serviço na Região Sul.
+              Operamos com rede de distribuidores oficiais para entregar itens de alto giro com menor lead time e faturamento transparente.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="segmentos" style="background: #ffffff; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-eyebrow">Portfólio de Fornecimento</div>
+          <h2>Nossos 7 Segmentos (CNAEs)</h2>
+          <p>Mix padronizado de produtos essenciais com homologação técnica (INMETRO, ANVISA e ANATEL quando aplicável).</p>
+        </div>
+        <div class="grid-segments">
+          <article class="card">
+            <span class="cnae-tag">CNAE 4530-7/05</span>
+            <h3>Pneumáticos &amp; Câmaras de Ar</h3>
+            <p>Pneus novos com selo INMETRO para frotas leves e pesadas, câmaras de ar e protetores de aro.</p>
+          </article>
+          <article class="card">
+            <span class="cnae-tag">CNAE 4789-0/05</span>
+            <h3>Saneantes &amp; Limpeza</h3>
+            <p>Produtos domissanitários com registro ANVISA, hipoclorito, detergentes, desinfetantes e sacos para resíduos.</p>
+          </article>
+          <article class="card">
+            <span class="cnae-tag">CNAE 4772-5/00</span>
+            <h3>Higiene Pessoal &amp; Cosméticos</h3>
+            <p>Papel higiênico e toalha, sabonetes líquidos, álcool em gel, fraldas descartáveis e protetor solar.</p>
+          </article>
+          <article class="card">
+            <span class="cnae-tag">CNAE 4761-0/03</span>
+            <h3>Papelaria &amp; Expediente</h3>
+            <p>Papel A4, bobinas térmicas, suprimentos administrativos e kits de material escolar.</p>
+          </article>
+          <article class="card">
+            <span class="cnae-tag">CNAE 4751-2/01</span>
+            <h3>Informática &amp; Suprimentos</h3>
+            <p>Computadores, notebooks, monitores, impressoras, nobreaks, periféricos, rede e toners originais.</p>
+          </article>
+          <article class="card">
+            <span class="cnae-tag">CNAE 4752-1/00</span>
+            <h3>Telefonia &amp; Comunicação</h3>
+            <p>Telefones IP, smartphones corporativos e rádios comunicadores homologados pela ANATEL.</p>
+          </article>
+          <article class="card">
+            <span class="cnae-tag">CNAE 4789-0/99</span>
+            <h3>Descartáveis &amp; Copa</h3>
+            <p>Copos descartáveis, insumos de copa e utilidades padronizadas de reposição recorrente.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="diferenciais">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-eyebrow">Diferenciais Logísticos</div>
+          <h2>Agilidade sem gargalos de estoque</h2>
+          <p>Arquitetura operacional pensada para cumprir prazos contratuais com precisão.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <div class="icon-box">01</div>
+            <h3>Cross-Docking Inteligente</h3>
+            <p>Integração direta com distribuidores atacadistas e fabricantes, evitando custos de armazenagem e acelerando o despacho.</p>
+          </article>
+          <article class="card">
+            <div class="icon-box">02</div>
+            <h3>Foco Logístico no Sul (RS/SC/PR)</h3>
+            <p>Malha concentrada nos três estados do Sul para reduzir prazos de trânsito, avarias e custos de frete CIF.</p>
+          </article>
+          <article class="card">
+            <div class="icon-box">03</div>
+            <h3>Rastreabilidade &amp; Compliance</h3>
+            <p>Emissão ágil de Ordens de Compra, conferência de DANFE/XML, monitoramento de rastreio e controle rigoroso de certidões.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato">
+      <div class="container">
+        <div class="contact-wrap">
+          <div>
+            <h2>Pronto para cotar ou enviar um Empenho?</h2>
+            <p>
+              Órgãos públicos, pregoeiros, compradores corporativos e distribuidores B2B podem falar diretamente com nossa equipe de operações e licitações.
+            </p>
+            <div style="display:flex; flex-wrap:wrap; gap:0.8rem;">
+              <a href="mailto:cenklersupply@gmail.com?subject=Contato%20Comercial%20-%20Cenkler%20Supply" class="btn btn-primary">
+                Enviar E-mail Agora
+              </a>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div style="font-size:0.82rem; text-transform:uppercase; letter-spacing:0.06em; color:#93c5fd; font-weight:700;">
+              Canal Oficial B2G &amp; B2B
+            </div>
+            <div class="email-display" id="email-cenkler">cenklersupply@gmail.com</div>
+            <button type="button" class="btn btn-outline" id="btn-copiar" style="width:100%;">
+              Copiar E-mail
+            </button>
+            <div class="copy-feedback" id="copy-feedback" aria-live="polite"></div>
+            <div style="margin-top:0.8rem; font-size:0.85rem; color:#cbd5e1;">
+              Atendimento: Segunda a Sexta • 08h às 18h (BRT)<br />
+              Região de atuação: Rio Grande do Sul, Santa Catarina e Paraná
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span><strong>Cenkler Supply</strong> — Operações B2G &amp; B2B em Cross-Docking (RS • SC • PR)</span>
+      <span>Contato: <a href="mailto:cenklersupply@gmail.com" style="color:var(--navy); font-weight:600;">cenklersupply@gmail.com</a></span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.getElementById("btn-copiar");
+      var fb = document.getElementById("copy-feedback");
+      var email = "cenklersupply@gmail.com";
+      if (!btn) return;
+      btn.addEventListener("click", function () {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(email).then(function () {
+            fb.textContent = "E-mail copiado para a área de transferência.";
+          }).catch(function () {
+            fb.textContent = email;
+          });
+        } else {
+          fb.textContent = email;
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
