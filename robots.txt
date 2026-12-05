@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://josiascode.github.io/cenkler-supply-site/sitemap.xml

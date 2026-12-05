@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="12" fill="#1B2432"/>
+  <!-- Gold chevron detail above K stem -->
+  <path d="M32.5 19.5L37.5 14.5L42.5 19.5" stroke="#B5945B" stroke-width="3.2" stroke-linecap="square" stroke-linejoin="miter"/>
+  <!-- Geometric C -->
+  <path d="M29.2 26.8C27.4 24.7 24.8 23.5 21.8 23.5C16.2 23.5 12 27.6 12 33.5C12 39.4 16.2 43.5 21.8 43.5C24.9 43.5 27.5 42.2 29.3 40" stroke="#FFFFFF" stroke-width="4.4" stroke-linecap="butt"/>
+  <!-- Geometric K -->
+  <path d="M37.5 22.5V45M50.5 23.5L39.5 34.2L51.2 45" stroke="#FFFFFF" stroke-width="4.4" stroke-linecap="square" stroke-linejoin="miter"/>
+</svg>
